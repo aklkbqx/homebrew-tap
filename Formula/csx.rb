@@ -3,8 +3,8 @@ class Csx < Formula
 
   desc "Switch between Codex accounts and compare their remaining quota"
   homepage "https://csx.aklkbqx.com/"
-  url "https://github.com/aklkbqx/csx/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "9bf6c7e381df7e16d71fef4f91c1626a2f454d0c389082c4b14e941d5c2f256e"
+  url "https://github.com/aklkbqx/csx/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "0cf6192963228e79d5ab64357baaf80320860790dda08b31e2bb859593bef68d"
   license "MIT"
 
   depends_on :macos
